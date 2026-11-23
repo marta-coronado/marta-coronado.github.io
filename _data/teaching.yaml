@@ -4,7 +4,7 @@
   subtitle: BSc in Genetics · UAB · course coordinator · 2019–
   group: uab
   image: images/teaching-tab.jpg
-  link: https://marta-coronado.github.io/TAB/
+  link: https://marta-coronado.science/TAB/
   description: Elective course I designed in 2019 and have coordinated since. Hands-on bioinformatics as in a real research project (reproducible workflows with Jupyter, GitHub and Overleaf, differential expression, single-cell analysis with Seurat), combined with seminars by young researchers. Taught in English.
   repo: marta-coronado/TAB
 
@@ -12,7 +12,7 @@
   subtitle: BSc in Genetics · UAB · course coordinator · 2025–
   group: uab
   image: images/teaching-biostatistics.jpg
-  link: https://marta-coronado.github.io/biostatistics-uab/
+  link: https://marta-coronado.science/biostatistics-uab/
   description: Theory, seminars and computer practicals of the Biostatistics course.
   repo: marta-coronado/biostatistics-uab
 
@@ -20,7 +20,7 @@
   subtitle: BSc in Bioinformatics · UPC
   group: upc
   image: images/teaching-dataviz.jpg
-  link: https://marta-coronado.github.io/data_visualization/
+  link: https://marta-coronado.science/data_visualization/
   description: Theory resources and computer lab materials of the Data Visualization course (R, ggplot2, R Markdown and Shiny).
   repo: marta-coronado/data_visualization
 

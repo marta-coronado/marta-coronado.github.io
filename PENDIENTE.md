@@ -35,5 +35,5 @@ Cambios hechos EN LOCAL (todavía no subidos a GitHub; se publican al hacer `git
    (ID de Scholar: aD0b6EEAAAAJ, ya lo tengo: ¿lo añado como enlace?)
 7. **Licencia de los materiales docentes**: ¿CC BY 4.0 para el contenido y MIT/GPL para el código?
 8. **PDF del CV descargable**: ¿quieres enlazar uno? (Se haría una versión pública, sin DNI, teléfono ni dirección.)
-9. **Nombre/URL**: `marta-coronado.github.io/adaptomics`, ¿te gusta o prefieres otro?
+9. ~~Nombre/URL~~: HECHO, dominio propio marta-coronado.science (23/11/2026).
 10. **Blog**: ¿lo activamos (noticias: proyectos concedidos, papers, congresos)?
