@@ -59,7 +59,7 @@ Universitat Autònoma de Barcelona · Extraordinary Award
 - **CATick** · Institut d'Estudis Catalans, Catalan Biogenome Project (IEC-BG5-2026-19), co-PI with Dr. Óscar Cabezón · 2026–2027
 - **Supercomputing allocation** · Spanish Supercomputing Network, 40,000 CPU hours on Finis Terrae III (BCV-2026-1-0052) · 2026
 
-I have also been a team member of 10 competitive projects, including an ERC Consolidator Grant. See [Projects](projects).
+I have also been a team member of 10 competitive projects, including an ERC Consolidator Grant.
 
 {% include section.html %}
 
