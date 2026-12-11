@@ -1,8 +1,5 @@
 ---
 title: Lab culture
-nav:
-  order: 5
-  tooltip: How we work together
 ---
 
 # {% include icon.html icon="fa-solid fa-seedling" %}Lab culture
