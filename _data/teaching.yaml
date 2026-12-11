@@ -17,6 +17,14 @@
   repo: marta-coronado/biostatistics-uab
 
 - title: Data Visualization
+  subtitle: MSc in Bioinformatics · UAB
+  group: uab
+  image: images/teaching-dataviz.jpg
+  link: https://marta-coronado.science/data_visualization_bioinformatics/
+  description: Theory and computer practicals of the Data Visualization lessons (genome browsers, file formats, tidy data and ggplot2).
+  repo: marta-coronado/data_visualization_bioinformatics
+
+- title: Data Visualization
   subtitle: BSc in Bioinformatics · UPC
   group: upc
   image: images/teaching-dataviz.jpg
