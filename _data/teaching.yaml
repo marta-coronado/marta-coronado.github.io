@@ -36,4 +36,6 @@
   subtitle: BSc in Bioinformatics · UPC
   group: upc
   image: images/teaching-phylogenomics.jpg
-  description: Practical sessions of the Phylogenomics course.
+  link: https://marta-coronado.science/phylogenomics/
+  description: Theory and practical sessions of the Phylogenomics and Comparative Genomics course (genes and their functions, comparative sequence analysis, orthology).
+  repo: marta-coronado/phylogenomics
